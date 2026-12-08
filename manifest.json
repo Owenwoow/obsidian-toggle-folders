@@ -1,0 +1,9 @@
+{
+  "id": "toggle-img-folders",
+  "name": "Toggle Folders",
+  "version": "2.0.0",
+  "minAppVersion": "1.1.0",
+  "description": "在左侧文件目录树中自定义隐藏/显示任意文件与文件夹，并独立支持一键隐藏 img 等附件目录，不影响图片渲染与相对路径。",
+  "author": "Owen_W",
+  "isDesktopOnly": false
+}
